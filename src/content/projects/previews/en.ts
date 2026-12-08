@@ -3,7 +3,7 @@ import thumbnailServiciosMultiplesOmm from "../../../assets/images/projects/serv
 import thumbnailAjCenter from "../../../assets/images/projects/aj-center/Aj-Center Admin.png";
 import thumbnailZybus from "../../../assets/images/projects/zybus/ZyBus.png";
 import thumbnailGameVerse from "../../../assets/images/projects/GameVerse/Captura de pantalla 2026-05-21 024252.png";
-import thumbnailCineFlix from "../../../assets/images/projects/CineFlix/image.png";
+import thumbnailCineFlix from "../../../assets/images/projects/CineFlix/Inicio.png";
 import thumbnailOdooAccounting from "../../../assets/images/projects/odoo-accounting/accounting.png";
 
 import type { ProjectPreview } from "../../types";
